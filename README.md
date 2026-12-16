@@ -1,22 +1,16 @@
-# OctoAcme Project Management Docs
+# Scale institutional knowledge using Copilot Spaces
 
-Projects follow a lifecycle of **Initiation → Planning → Execution & Tracking → Release → Retrospective**:
+<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
 
-- **Initiation:** one-pager, stakeholder alignment, go/no-go decision.
-- **Planning:** prioritized backlog, Definition of Done, release plan.
-- **Execution & Tracking:** standups, PR workflow, QA, blocker escalation.
-- **Release:** deployment checklists, rollback playbook.
-- **Retrospective:** action items and continuous improvement.
+Hey SviatlanaHimpel!
 
-Risks are tracked in a weekly-reviewed register with defined escalation paths and communication templates. Work is supported by clearly defined roles: Project Manager (PM), Product Manager (PdM), Developers, QA, and Stakeholders.
+Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
 
-## Docs
+Remember, it's self-paced so feel free to take a break! ☕️
 
-- [Project management overview](docs/octoacme-project-management-overview.md)
-- [Project initiation](docs/octoacme-project-initiation.md)
-- [Project planning](docs/octoacme-project-planning.md)
-- [Execution & tracking](docs/octoacme-execution-and-tracking.md)
-- [Risks & communication](docs/octoacme-risks-and-communication.md)
-- [Release & deployment](docs/octoacme-release-and-deployment.md)
-- [Retrospective & continuous improvement](docs/octoacme-retrospective-and-continuous-improvement.md)
-- [Roles & personas](docs/octoacme-roles-and-personas.md)
+[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/SviatlanaHimpel/skills-scale-institutional-knowledge-using-copilot-spaces/issues/1)
+
+---
+
+&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
+
